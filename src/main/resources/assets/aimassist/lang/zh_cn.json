@@ -1,0 +1,24 @@
+{
+  "key.aimassist.lock_entity": "锁定实体",
+  "key.categories.aimassist": "瞄准辅助",
+
+  "aimassist.configuration.title": "瞄准辅助",
+
+  "aimassist.configuration.smoothing_speed": "平滑过渡速度",
+  "aimassist.configuration.smoothing_speed.tooltip": "平滑过渡速度 (0.0 - 1.0, 值越大越快)",
+
+  "aimassist.configuration.max_lock_distance": "最大锁定距离",
+  "aimassist.configuration.max_lock_distance.tooltip": "最大锁定距离 (方块)",
+
+  "aimassist.configuration.entity_type_filters": "实体类型过滤",
+  "aimassist.configuration.entity_type_filters.tooltip": "允许锁定的实体类型 (逗号分隔, 留空表示允许所有实体)",
+
+  "aimassist.configuration.lock_message": "锁定消息",
+  "aimassist.configuration.lock_message.tooltip": "锁定实体时的消息",
+
+  "aimassist.configuration.unlock_message": "取消锁定消息",
+  "aimassist.configuration.unlock_message.tooltip": "取消锁定时的消息",
+
+  "aimassist.configuration.no_entity_message": "无实体消息",
+  "aimassist.configuration.no_entity_message.tooltip": "未找到可锁定实体时的消息"
+}

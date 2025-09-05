@@ -1,0 +1,28 @@
+#neoforge.mods.toml
+# The name of the mod loader type to load - for regular FML @Mod mods it should be javafml
+modLoader = "javafml" #mandatory
+
+# A version range to match for said mod loader - for regular FML @Mod it will be the FML version. This is currently 2.
+loaderVersion = "[1,)" #mandatory
+
+# The license for you mod. This is mandatory metadata and allows for easier comprehension of your redistributive properties.
+# Review your options at https://choosealicense.com/. All rights reserved is the default copyright stance, and is thus the default here.
+license = "MIT"
+
+# A list of mods - how many allowed here is determined by the individual mod loader
+[[mods]] #mandatory
+modId = "aimassist"
+version = "1.0.0"
+displayName = "AimAssist Mod"
+authors = "tea"
+
+# The description text for the mod (multi line!) (#mandatory)
+description = "A mod that allows locking onto entities with middle mouse button"
+
+# Mod依赖声明
+[[dependencies.aimassist]]
+modId = "neoforge"
+mandatory = true
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"

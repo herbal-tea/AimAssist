@@ -1,0 +1,24 @@
+{
+  "key.aimassist.lock_entity": "Lock Entity",
+  "key.categories.aimassist": "Aim Assist",
+
+  "aimassist.configuration.title": "Aim Assist",
+
+  "aimassist.configuration.smoothing_speed": "Smoothing Speed",
+  "aimassist.configuration.smoothing_speed.tooltip": "Smoothing transition speed (0.0 - 1.0, higher value means faster)",
+
+  "aimassist.configuration.max_lock_distance": "Max Lock Distance",
+  "aimassist.configuration.max_lock_distance.tooltip": "Maximum lock distance (blocks)",
+
+  "aimassist.configuration.entity_type_filters": "Entity Type Filters",
+  "aimassist.configuration.entity_type_filters.tooltip": "Allowed entity types (comma separated, empty means all entities)",
+
+  "aimassist.configuration.lock_message": "Lock Message",
+  "aimassist.configuration.lock_message.tooltip": "Message when locking entity",
+
+  "aimassist.configuration.unlock_message": "Unlock Message",
+  "aimassist.configuration.unlock_message.tooltip": "Message when unlocking entity",
+
+  "aimassist.configuration.no_entity_message": "No Entity Message",
+  "aimassist.configuration.no_entity_message.tooltip": "Message when no lockable entity found"
+}
